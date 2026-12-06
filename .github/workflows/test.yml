@@ -10,5 +10,5 @@ jobs:
           run: echo "in few month i will be developer"
 
         - name: check condition
-          if: .github.ref == 'refs/head/master'
+          if: github.ref == 'refs/head/master'
           run: echo "yes its on master branch"
