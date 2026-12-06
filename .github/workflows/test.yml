@@ -10,5 +10,5 @@ jobs:
          run: echo "print my  message"
 
        - name: check previous exexcutio
-         if: sucess()
+         if: success()
          run: echo "every part of code is sucessful"
