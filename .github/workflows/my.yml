@@ -1,0 +1,14 @@
+name:  expression
+
+on: push 
+
+jobs:
+  expre_job:
+     runs-on: ubuntu-latest
+     steps:
+       - name: just print value
+         run: echo "print my first message"
+
+       - name: show repo
+         run:  echo "repo  is ${{github.repository}}"
+         
