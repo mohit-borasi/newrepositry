@@ -1,0 +1,24 @@
+name: workflows
+
+on: push
+
+jobs:
+
+  first_job:
+    runs-on: ubuntu-latest
+    defaults:
+       run: 
+         working-directory: myapp
+
+    steps:
+      - name: put code in machine
+        uses: actions/checkout@v4
+
+      - name: setup node env
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: myapp/package-lock.json
+      - name: install depedency
+        run: npm ci
